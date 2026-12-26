@@ -1,0 +1,4 @@
+regular	../../fixtures/DSS/sample7/raw/sample7.dss	/GREEN RIVER/GLENFIR/FLOW//1Hour/OBS/	1992-04-22T01:00	1992-04-22T05:00
+regular	../../fixtures/DSS/sample7/raw/sample7.dss	//SACRAMENTO/PRECIP-INC//1Day/OBS/	2005-01-01T00:00	2005-01-04T00:00
+paired	../../fixtures/DSS/sample7/raw/sample7.dss	/MY BASIN/DEER CREEK/STAGE-FLOW///USGS/
+events	../../fixtures/DSS/all/raw/examples-all-data-types.dss	/irregular-time-series/FAIR OAKS CA/FLOW-ANNUAL PEAK//IR-Century/USGS/	1990-01-01T00:00	2000-01-01T00:00

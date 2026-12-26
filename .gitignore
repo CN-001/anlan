@@ -1,0 +1,9 @@
+# 本地依赖、构建与运行产物（不入库）
+node_modules/
+build/
+dist/
+__pycache__/
+*.pyc
+*.hydro.json
+*.hydro.db
+*.hcamp

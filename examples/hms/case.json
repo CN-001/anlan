@@ -1,0 +1,16 @@
+{
+  "id": "hms-demo",
+  "product": "HEC-HMS",
+  "version": "synthetic-1",
+  "synthetic": true,
+  "entry": "raw/a.hms",
+  "expected": {
+    "type": "HEC-HMS",
+    "members": [
+      "a.hms",
+      "sub/a.gage",
+      "test.dss"
+    ],
+    "issues": []
+  }
+}

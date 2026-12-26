@@ -1,0 +1,18 @@
+{
+  "id": "ras-demo",
+  "product": "HEC-RAS",
+  "version": "synthetic-1",
+  "synthetic": true,
+  "entry": "raw/a.prj",
+  "expected": {
+    "type": "HEC-RAS",
+    "members": [
+      "a.g01",
+      "a.p01",
+      "a.prj"
+    ],
+    "issues": [
+      "a.p01!missing!a.u01"
+    ]
+  }
+}

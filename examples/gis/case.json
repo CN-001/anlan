@@ -1,0 +1,17 @@
+{
+  "id": "gis-demo",
+  "product": "ArcGIS",
+  "version": "synthetic-1",
+  "synthetic": true,
+  "entry": "raw/a.shp",
+  "expected": {
+    "type": "Shapefile",
+    "members": [
+      "a.dbf",
+      "a.prj",
+      "a.shp",
+      "a.shx"
+    ],
+    "issues": []
+  }
+}
