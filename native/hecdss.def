@@ -1,0 +1,20 @@
+LIBRARY hecdss.dll
+EXPORTS
+ hec_dss_open
+ hec_dss_close
+ hec_dss_getVersion
+ hec_dss_getFileVersion
+ hec_dss_set_value
+ hec_dss_record_count
+ hec_dss_catalog
+ hec_dss_CONSTANT_MAX_PATH_SIZE
+ hec_dss_tsGetSizes
+ hec_dss_tsRetrieve
+ hec_dss_tsStoreRegular
+
+ hec_dss_pdRetrieveInfo
+ hec_dss_pdRetrieve
+ hec_dss_pdStore
+ hec_dss_tsStoreIrregular
+ hec_dss_gridRetrieve
+ hec_dss_gridStore
